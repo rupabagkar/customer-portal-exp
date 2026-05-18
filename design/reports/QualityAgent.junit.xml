@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="8" failures="0" skipped="0" time="8.43">
+  <testsuite name="QualityAgent" tests="8" failures="0" skipped="0">
+    <testcase name="inputs-present" classname="QualityAgent.inputs-present">
+    </testcase>
+    <testcase name="quality-repair" classname="QualityAgent.quality-repair">
+    </testcase>
+    <testcase name="quality-navigation" classname="QualityAgent.quality-navigation">
+    </testcase>
+    <testcase name="quality-visual" classname="QualityAgent.quality-visual">
+    </testcase>
+    <testcase name="output-design/mediation-report.json" classname="QualityAgent.output-design/mediation-report.json">
+    </testcase>
+    <testcase name="output-design/mediation-report.json-valid-json" classname="QualityAgent.output-design/mediation-report.json-valid-json">
+    </testcase>
+    <testcase name="output-design/reports/visual-validation.json" classname="QualityAgent.output-design/reports/visual-validation.json">
+    </testcase>
+    <testcase name="output-design/reports/visual-validation.json-valid-json" classname="QualityAgent.output-design/reports/visual-validation.json-valid-json">
+    </testcase>
+  </testsuite>
+</testsuites>

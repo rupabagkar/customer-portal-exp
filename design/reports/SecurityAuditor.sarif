@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/SecurityAuditor",
+          "version": "3.0.0",
+          "rules": []
+        }
+      },
+      "results": [],
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "startTimeUtc": "2026-05-18T04:49:58.610Z",
+          "endTimeUtc": "2026-05-18T04:49:58.777Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "LoginRegistration",
+    "name": "Login-Registration",
+    "type": "ui",
+    "props": [],
+    "figmaNodeId": null
+  },
+  {
+    "id": "MainDashboard",
+    "name": "Main-Dashboard",
+    "type": "ui",
+    "props": [],
+    "figmaNodeId": null
+  }
+]

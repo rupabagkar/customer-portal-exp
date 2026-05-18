@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-05-18T04:47:12.041Z",
+  "ready": true,
+  "checks": [
+    {
+      "id": "node-version",
+      "description": "Node.js >= 18",
+      "status": "pass",
+      "detail": "Found v24.14.1"
+    },
+    {
+      "id": "git-available",
+      "description": "Git repository detected",
+      "status": "warn",
+      "detail": "No .git — rollback limited to fs-snapshot"
+    },
+    {
+      "id": "write-permission",
+      "description": "Workspace is writable",
+      "status": "pass",
+      "detail": "Write access confirmed"
+    },
+    {
+      "id": "package-json",
+      "description": "package.json present",
+      "status": "pass",
+      "detail": "Found"
+    },
+    {
+      "id": "node-modules",
+      "description": "node_modules installed",
+      "status": "warn",
+      "detail": "package.json found but node_modules missing — consider running npm install"
+    },
+    {
+      "id": "design-dir",
+      "description": "design/ directory accessible",
+      "status": "pass",
+      "detail": "Already exists"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "No git repository — rollback will use filesystem snapshots",
+    "node_modules not found — agents may fail to resolve dependencies"
+  ]
+}

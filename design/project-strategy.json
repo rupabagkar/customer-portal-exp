@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-18T04:47:13.205Z",
+    "agentVersion": "1.0.0",
+    "scope": "greenfield",
+    "complexity": "medium"
+  },
+  "mode": "greenfield",
+  "riskProfile": {
+    "level": "low",
+    "score": 2,
+    "maxScore": 12,
+    "confidence": 0.95,
+    "factors": [
+      "greenfield-low-risk",
+      "medium-complexity"
+    ],
+    "rationale": "Risk low (2/12): greenfield-low-risk, medium-complexity"
+  },
+  "agentPermissions": {
+    "UIUXAnalyser": {
+      "allowed": [
+        "analyze",
+        "extract",
+        "audit"
+      ],
+      "denied": []
+    },
+    "UIBuilder": {
+      "allowed": [
+        "create",
+        "modify"
+      ],
+      "denied": []
+    },
+    "APIAgent": {
+      "allowed": [
+        "create",
+        "modify"
+      ],
+      "denied": []
+    },
+    "SecurityAuditor": {
+      "allowed": [
+        "scan",
+        "report"
+      ],
+      "denied": []
+    },
+    "TestingAgent": {
+      "allowed": [
+        "create",
+        "modify"
+      ],
+      "denied": []
+    },
+    "DesignMediator": {
+      "allowed": [
+        "analyze",
+        "resolve",
+        "escalate"
+      ],
+      "denied": []
+    },
+    "ChangeImpact": {
+      "allowed": [
+        "analyze",
+        "report"
+      ],
+      "denied": []
+    }
+  },
+  "validationStrictness": "standard",
+  "repoState": {
+    "hasGit": false,
+    "hasPriorRuns": false,
+    "runCount": 1
+  },
+  "orchestrationHints": {
+    "parallelizeBuilders": true,
+    "skipDesignMediator": true,
+    "skipChangeImpact": true,
+    "skipTestingAgent": true,
+    "requireSecurityPass": true
+  }
+}

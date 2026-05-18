@@ -1,0 +1,45 @@
+{
+  "$schema": "accessibility-report/2.0",
+  "generatedAt": "2026-05-18T04:47:14.774Z",
+  "standard": "WCAG 2.1 AA",
+  "summary": {
+    "total": 3,
+    "critical": 3,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+  },
+  "passed": false,
+  "issues": [
+    {
+      "id": "img-alt-0",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": "src\\App.tsx",
+      "line": 14,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-1",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": "src\\App.tsx",
+      "line": 45,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-2",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": "src\\App.tsx",
+      "line": 51,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    }
+  ]
+}

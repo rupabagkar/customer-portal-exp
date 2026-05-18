@@ -1,0 +1,259 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-18T04:49:57.016Z",
+    "framework": "react",
+    "scope": "greenfield",
+    "agentVersion": "3.0.0",
+    "phases": [
+      "interpretation",
+      "architecture",
+      "synthesis",
+      "validation",
+      "optimization",
+      "reporting"
+    ],
+    "irFingerprint": "218226:7b0a20202224736368656d61223a202264657369676e2d69722f322e30222c0a2020226d657461223a207b0a202020202270726f6a6563744e616d65223a2022437573746f6d65722d506f7274616c2d457870657269656e6365222c0a202020202273636f7065223a2022677265656e6669656c64222c0a2020202022636f6d706c6578697479223a20226d656469756d222c0a20202020226672616d65776f726b223a20227265616374222c0a20202020226261636b656e644672616d65776f726b223a20226e6f6e65222c0a20202020226461746162617365223a20226e6f6e65222c0a2020202022636c6f7564223a20226e6f6e65222c0a202020202264657369676e536f7572636573223a205b0a2020202020202275726c220a202020205d2c0a2020202022736f7572636573223a205b0a2020202020202275726c220a202020205d2c0a20202020226465736372697074696f6e223a2022222c0a202020202267656e6572617465644174223a2022323032362d30352d31385430343a34373a31342e3735375a222c0a20202020226167656e7456657273696f6e223a2022322e302e30222c0a20202020226669676d61436f646548696e7473223a2022636f6e737420696d67436f6e7461696e6572203d205c2268747470733a2f2f7777772e6669676d612e636f6d2f6170692f6d63702f61737365742f35376537386563392d366664632d343736372d613731642d6262376435323636343762395c223b5c6e636f6e737420696d6749636f6e203d205c2268747470733a2f2f7777772e6669676d612e636f6d2f6170692f6d63702f61737365742f38376238316131322d356563642d343262662d623465302d3339303539626231323732615c223b5c6e636f6e737420696d6749636f6e31203d205c2268747470733a2f2f7777772e6669676d612e636f6d2f6170692f6d63702f61737365742f30636336383130382d336239332d343633622d613035312d3463366431663166306432315c223b5c6e636f6e737420696d67436f6e7461696e657231203d205c2268747470733a2f2f7777772e6669676d612e636f6d2f6170692f6d63702f61737365742f64343730333139382d636637392d343434302d616566662d3933333064353762666336325c223b5c6e636f6e737420696d67436f6e7461696e657232203d205c2268747470733a2f2f7777772e6669676d612e636f6d2f6170692f6d63702f61737365742f65376163373836612d336135352d343636312d396134392d6236363138346639326138615c223b5c6e5c6e6578706f72742064656661756c742066756e6374696f6e204c6f67696e526567697374726174696f6e2829207b5c6e202072657475726e20285c6e202020203c64697620636c6173734e616d653d5c22636f6e74656e742d7374726574636820666c6578206974656d732d63656e746572206a7573746966792d63656e7465722070782d5b3870785d2072656c61746976652073697a652d66756c6c5c2220646174612d6e6f64652d69643d5c223130393a38385c22207374796c653d7b7b206261636b67726f756e64496d6167653a205c226c696e6561722d6772616469656e742839306465672c20726762283235302c203235302c20323530292030252c20726762283235302c203235302c20323530292031303025292c206c696e6561722d6772616469656e742839306465672c20726762283235352c203235352c20323535292030252c20726762283235352c203235352c20323535292031303025295c22207d7d20646174612d6e616d653d5c224c6f67696e202f20526567697374726174696f6e5c223e5c6e2020202020203c64697620636c6173734e616d653d5c2262672d5b233030346163365d20636f6e74656e742d7374726574636820666c657820666c65782d636f6c20682d5b3130323470785d206974656d732d7374617274206a7573746966792d6265747765656e206f766572666c6f772d636c697020702d5b333270785d2072656c617469766520736872696e6b2d3020772d5b35313270785d5c2220646174612d6e6f64652d69643d5c223130393a38395c2220646174612d6e616d653d5c2253656374696f6e202d204272616e64205369646520284c6566742f53706c6974295c223e5c6e20202020202020203c64697620636c6173734e616d653d5c226162736f6c75746520696e7365742d30206f7061636974792d31305c2220646174612d6e6f64652d69643d5c223130393a39305c2220646174612d6e616d653d5c22537562746c65204261636b67726f756e64205061747465726e2f4772616469656e745c22202f3e5c6e20202020202020203c64697620636c6173734e616d653d5c22636f6e74656e742d7374726574636820666c6578206761702d5b3870785d206974656d732d63656e7465722072656c617469766520736872696e6b2d3020772d66756c6c5c2220646174612d6e6f64652d69643d5c223130393a39315c2220646174612d6e616d653d5c22436f6e7461696e65725c223e5c6e202020202020202020203c64697620636c6173734e616d653d5c2262672d776869746520636f6e74656e742d737472657463682064726f702d736861646f772d5b3070785f3170785f3170785f7267626128302c302c302c302e3035295d20666c6578206974656d732d63656e746572206a7573746966792d63656e7465722072656c617469766520726f756e6465642d5b3870785d20736872696e6b2d302073697a652d5b343070785d5c2220646174612d6e6f64652d69643d5c223130393a39325c"
+  },
+  "files": [
+    {
+      "path": "src/components/types.ts",
+      "type": "types",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "type": "tokens",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/layout/Layout.tsx",
+      "type": "layout",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/LoginRegistration.tsx",
+      "type": "component",
+      "component": "Login-Registration",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/MainDashboard.tsx",
+      "type": "component",
+      "component": "Main-Dashboard",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/LoginRegistrationPage.tsx",
+      "type": "page",
+      "component": "Login / Registration",
+      "action": "create",
+      "figmaSourced": true
+    },
+    {
+      "path": "src/pages/MainDashboardPage.tsx",
+      "type": "page",
+      "component": "Main Dashboard",
+      "action": "create",
+      "figmaSourced": true
+    },
+    {
+      "path": "src/pages/routes.tsx",
+      "type": "routing",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/App.tsx",
+      "type": "entry",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/main.tsx",
+      "type": "entry",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/index.css",
+      "type": "style",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "index.html",
+      "type": "entry",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/schemas/LoginRegistrationSchema.ts",
+      "type": "validation-schema",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/services/LoginRegistrationService.ts",
+      "type": "api-service",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/services/authService.ts",
+      "type": "auth-guard",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/guards/RequireAuth.tsx",
+      "type": "auth-guard",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/generated/componentRegistry.ts",
+      "type": "registry",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/store/appStore.ts",
+      "type": "store",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/layout/LayoutNormalizer.tsx",
+      "type": "layout-normalizer",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/LoginRegistration.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/MainDashboard.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/LoginRegistrationPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/MainDashboardPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "security-report.json",
+      "type": "security-report",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/i18n/locales/en.json",
+      "type": "i18n",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/i18n/index.ts",
+      "type": "i18n",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/error/ErrorBoundary.tsx",
+      "type": "error-boundary",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/services/apiClient.ts",
+      "type": "api-client",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": ".env.example",
+      "type": "env-config",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/config/env.ts",
+      "type": "env-config",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/LoginRegistration.stories.tsx",
+      "type": "story",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/MainDashboard.stories.tsx",
+      "type": "story",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    }
+  ],
+  "summary": {
+    "totalFiles": 32,
+    "pages": 2,
+    "components": 2,
+    "routes": 1,
+    "validationPassed": true,
+    "optimizationSuggestions": 2,
+    "confidence": 0.8
+  },
+  "assets": {
+    "total": 21,
+    "downloaded": 21,
+    "cached": 0,
+    "failed": 0,
+    "capped": 0
+  }
+}

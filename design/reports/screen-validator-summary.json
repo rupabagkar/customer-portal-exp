@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-05-18T04:50:03.101Z",
+  "issuesFound": 2,
+  "issuesFixed": 2,
+  "issuesSkipped": 0,
+  "issues": [
+    {
+      "type": "missing-import",
+      "severity": "error",
+      "message": "\"authService\" imported in src\\components\\guards\\RequireAuth.tsx but file does not exist",
+      "fixed": true
+    },
+    {
+      "type": "missing-import",
+      "severity": "error",
+      "message": "\"types\" imported in src\\store\\appStore.ts but file does not exist",
+      "fixed": true
+    }
+  ]
+}

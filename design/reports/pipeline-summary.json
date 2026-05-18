@@ -1,0 +1,531 @@
+{
+  "generatedAt": "2026-05-18T04:50:22.822Z",
+  "pipeline": "AgentStudio",
+  "success": true,
+  "agents": [
+    {
+      "id": "ProjectArchitect",
+      "success": true,
+      "duration": 1287,
+      "gatesPassed": 4,
+      "gatesTotal": 4,
+      "artifacts": 1
+    },
+    {
+      "id": "UIUXAnalyser",
+      "success": true,
+      "duration": 1581,
+      "gatesPassed": 8,
+      "gatesTotal": 9,
+      "artifacts": 0
+    },
+    {
+      "id": "ChangeImpact",
+      "success": true,
+      "duration": 0,
+      "gatesPassed": 0,
+      "gatesTotal": 0,
+      "artifacts": 0
+    },
+    {
+      "id": "UIBuilder",
+      "success": true,
+      "duration": 162151,
+      "gatesPassed": 30,
+      "gatesTotal": 34,
+      "artifacts": 40
+    },
+    {
+      "id": "APIAgent",
+      "success": true,
+      "duration": 713,
+      "gatesPassed": 3,
+      "gatesTotal": 4,
+      "artifacts": 0
+    },
+    {
+      "id": "SecurityAuditor",
+      "success": true,
+      "duration": 967,
+      "gatesPassed": 7,
+      "gatesTotal": 7,
+      "artifacts": 1
+    },
+    {
+      "id": "TestingAgent",
+      "success": true,
+      "duration": 0,
+      "gatesPassed": 0,
+      "gatesTotal": 0,
+      "artifacts": 0
+    },
+    {
+      "id": "QualityAgent",
+      "success": true,
+      "duration": 8425,
+      "gatesPassed": 8,
+      "gatesTotal": 8,
+      "artifacts": 0
+    },
+    {
+      "id": "NavigationPatcher",
+      "success": true,
+      "duration": 729,
+      "gatesPassed": 4,
+      "gatesTotal": 4,
+      "artifacts": 1
+    },
+    {
+      "id": "ConfidenceAuditor",
+      "success": true,
+      "duration": 8358,
+      "gatesPassed": 5,
+      "gatesTotal": 5,
+      "artifacts": 2
+    }
+  ],
+  "gates": [
+    {
+      "id": "V1",
+      "label": "Design Structural (empty screens = hard block)",
+      "blocking": false,
+      "passed": true,
+      "duration": 9,
+      "checks": 13,
+      "failures": 0,
+      "warnings": 1,
+      "policyApplied": {
+        "gateId": "V1",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      }
+    },
+    {
+      "id": "V2-UI",
+      "label": "UI Boundary",
+      "blocking": false,
+      "passed": true,
+      "duration": 30,
+      "checks": 7,
+      "failures": 0,
+      "warnings": 0,
+      "policyApplied": {
+        "gateId": "V2-UI",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      }
+    },
+    {
+      "id": "V2-API",
+      "label": "API Boundary",
+      "blocking": false,
+      "passed": true,
+      "duration": 10,
+      "checks": 3,
+      "failures": 0,
+      "warnings": 0,
+      "policyApplied": {
+        "gateId": "V2-API",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      }
+    },
+    {
+      "id": "V3",
+      "label": "Security (BLOCKING on critical findings)",
+      "blocking": true,
+      "passed": true,
+      "duration": 6,
+      "checks": 3,
+      "failures": 0,
+      "warnings": 0,
+      "policyApplied": {
+        "gateId": "V3",
+        "originalBlocking": true,
+        "effectiveBlocking": true,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": 0,
+        "thresholdsApplied": {},
+        "onFail": "block"
+      }
+    },
+    {
+      "id": "V5-Repair",
+      "label": "Quality: Screen Repair",
+      "blocking": false,
+      "passed": true,
+      "duration": 13,
+      "checks": 3,
+      "failures": 0,
+      "warnings": 0,
+      "policyApplied": {
+        "gateId": "V5-Repair",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      }
+    },
+    {
+      "id": "V5-Visual",
+      "label": "Quality: Visual Fidelity",
+      "blocking": false,
+      "passed": false,
+      "duration": 8,
+      "checks": 4,
+      "failures": 1,
+      "warnings": 0,
+      "policyApplied": {
+        "gateId": "V5-Visual",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": false,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      }
+    },
+    {
+      "id": "V7",
+      "label": "Quality: Navigation Graph",
+      "blocking": false,
+      "passed": true,
+      "duration": 44,
+      "checks": 8,
+      "failures": 0,
+      "warnings": 0,
+      "policyApplied": {
+        "gateId": "V7",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {
+          "maxMissingRoutes": null
+        },
+        "onFail": "warn"
+      }
+    },
+    {
+      "id": "V8",
+      "label": "Compile Check (tsc) — set maxCompileErrors in validation-policy.json to enforce",
+      "blocking": false,
+      "passed": true,
+      "duration": 5712,
+      "checks": 3,
+      "failures": 0,
+      "warnings": 0,
+      "policyApplied": {
+        "gateId": "V8",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {
+          "maxCompileErrors": null
+        },
+        "onFail": "warn"
+      }
+    },
+    {
+      "id": "V6",
+      "label": "Confidence Audit",
+      "blocking": false,
+      "passed": true,
+      "duration": 6,
+      "checks": 7,
+      "failures": 0,
+      "warnings": 1,
+      "policyApplied": {
+        "gateId": "V6",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      }
+    }
+  ],
+  "artifacts": [
+    "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\project-strategy.json",
+    "design/ui-build-plan.json",
+    "design/ui-architecture.json",
+    "src/components/types.ts",
+    "src/styles/tokens.css",
+    "src/components/layout/Layout.tsx",
+    "src/components/LoginRegistration.tsx",
+    "src/components/MainDashboard.tsx",
+    "src/pages/LoginRegistrationPage.tsx",
+    "src/pages/MainDashboardPage.tsx",
+    "src/pages/routes.tsx",
+    "src/App.tsx",
+    "src/main.tsx",
+    "src/index.css",
+    "index.html",
+    "src/schemas/LoginRegistrationSchema.ts",
+    "src/services/LoginRegistrationService.ts",
+    "src/services/authService.ts",
+    "src/components/guards/RequireAuth.tsx",
+    "src/generated/componentRegistry.ts",
+    "src/store/appStore.ts",
+    "src/components/layout/LayoutNormalizer.tsx",
+    "src/components/LoginRegistration.test.tsx",
+    "src/components/MainDashboard.test.tsx",
+    "src/pages/LoginRegistrationPage.test.tsx",
+    "src/pages/MainDashboardPage.test.tsx",
+    "security-report.json",
+    "src/i18n/locales/en.json",
+    "src/i18n/index.ts",
+    "src/components/error/ErrorBoundary.tsx",
+    "src/services/apiClient.ts",
+    ".env.example",
+    "src/config/env.ts",
+    "src/components/LoginRegistration.stories.tsx",
+    "src/components/MainDashboard.stories.tsx",
+    "design/reports/component-map.json",
+    "design/reports/ui-change-log.md",
+    "design/reports/assumptions.md",
+    "design/reports/security-impact.json",
+    "design/reports/ui-builder-confidence.json",
+    "design/ui-builder-manifest.json",
+    "design/reports/security-audit.json",
+    "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\reports\\navigation-patcher-summary.json",
+    "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\reports\\confidence-audit.json",
+    "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\reports\\confidence-audit.md"
+  ],
+  "totalDuration": 190805,
+  "failedGates": [],
+  "governor": {
+    "decisions": [
+      {
+        "gateId": "V1",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      },
+      {
+        "gateId": "V2-UI",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      },
+      {
+        "gateId": "V2-API",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      },
+      {
+        "gateId": "V3",
+        "originalBlocking": true,
+        "effectiveBlocking": true,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": 0,
+        "thresholdsApplied": {},
+        "onFail": "block"
+      },
+      {
+        "gateId": "V5-Repair",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      },
+      {
+        "gateId": "V5-Visual",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": false,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      },
+      {
+        "gateId": "V7",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {
+          "maxMissingRoutes": null
+        },
+        "onFail": "warn"
+      },
+      {
+        "gateId": "V8",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {
+          "maxCompileErrors": null
+        },
+        "onFail": "warn"
+      },
+      {
+        "gateId": "V6",
+        "originalBlocking": false,
+        "effectiveBlocking": false,
+        "passed": true,
+        "escalated": false,
+        "recentFailures": 0,
+        "escalateThreshold": null,
+        "thresholdsApplied": {},
+        "onFail": "warn"
+      },
+      {
+        "gateId": "confidence",
+        "type": "confidence-enforcement",
+        "passed": true,
+        "breaches": [],
+        "averageConfidence": 1,
+        "onBreach": "warn"
+      }
+    ],
+    "policyVersion": "1.2.0"
+  },
+  "strategy": {
+    "mode": "greenfield",
+    "riskProfile": "low",
+    "validationStrictness": "standard"
+  },
+  "memory": {
+    "runCount": 1,
+    "decisionsTotal": 0,
+    "openAssumptions": 0,
+    "activeConstraints": 0
+  },
+  "sensitivity": {
+    "totalClassified": 0,
+    "classifications": {}
+  },
+  "executionMode": "standard",
+  "preflight": {
+    "ready": true,
+    "checks": 6,
+    "warnings": 2
+  },
+  "failureTaxonomy": [],
+  "artifactOwnership": {
+    "ProjectArchitect": {
+      "owned": [],
+      "touched": [],
+      "read": []
+    },
+    "UIUXAnalyser": {
+      "owned": [],
+      "touched": [],
+      "read": []
+    },
+    "UIBuilder": {
+      "owned": [],
+      "touched": [],
+      "read": []
+    },
+    "APIAgent": {
+      "owned": [],
+      "touched": [],
+      "read": []
+    },
+    "SecurityAuditor": {
+      "owned": [],
+      "touched": [],
+      "read": []
+    },
+    "QualityAgent": {
+      "owned": [],
+      "touched": [],
+      "read": []
+    },
+    "NavigationPatcher": {
+      "owned": [],
+      "touched": [],
+      "read": []
+    },
+    "ConfidenceAuditor": {
+      "owned": [
+        "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\reports\\confidence-audit.json",
+        "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\reports\\confidence-audit.md"
+      ],
+      "touched": [],
+      "read": []
+    }
+  },
+  "determinism": {
+    "runId": "9312fbfa-6c71-4839-b962-6725f349fad2",
+    "timestamp": "2026-05-18T04:47:12.052Z",
+    "runFingerprint": "fea3659a30d79f07aca2b4c71bc781e6",
+    "deterministic": null,
+    "previousFingerprint": null,
+    "inputHashes": {
+      "agent-config.json": "0272c62feb1c8d56",
+      "design/project-memory.json": null,
+      "design/design.ir.json": null,
+      "design/manual-overrides.json": null,
+      "design/validation-policy.json": null,
+      "design/run-context.json": null,
+      "design/data-classification.json": null
+    },
+    "outputHashes": {}
+  }
+}

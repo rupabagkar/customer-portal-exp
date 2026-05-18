@@ -1,0 +1,80 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "generatedAt": "2026-05-18T04:47:14.771Z",
+  "color": {
+    "--figma-color-004ac6": {
+      "$value": "#004ac6",
+      "$type": "color"
+    },
+    "--figma-color-d5e3fc": {
+      "$value": "#d5e3fc",
+      "$type": "color"
+    },
+    "--figma-color-191b23": {
+      "$value": "#191b23",
+      "$type": "color"
+    },
+    "--figma-color-ffdbcd": {
+      "$value": "#ffdbcd",
+      "$type": "color"
+    },
+    "--figma-color-dbe1ff": {
+      "$value": "#dbe1ff",
+      "$type": "color"
+    },
+    "--figma-color-434655": {
+      "$value": "#434655",
+      "$type": "color"
+    },
+    "--figma-color-c3c6d7": {
+      "$value": "#c3c6d7",
+      "$type": "color"
+    },
+    "--figma-color-737686": {
+      "$value": "#737686",
+      "$type": "color"
+    },
+    "--figma-color-6b7280": {
+      "$value": "#6b7280",
+      "$type": "color"
+    },
+    "--figma-color-2563eb": {
+      "$value": "#2563eb",
+      "$type": "color"
+    },
+    "--figma-color-eeefff": {
+      "$value": "#eeefff",
+      "$type": "color"
+    },
+    "--figma-color-16a34a": {
+      "$value": "#16a34a",
+      "$type": "color"
+    },
+    "--figma-color-ba1a1a": {
+      "$value": "#ba1a1a",
+      "$type": "color"
+    },
+    "--figma-color-943700": {
+      "$value": "#943700",
+      "$type": "color"
+    },
+    "--figma-color-ffdad6": {
+      "$value": "#ffdad6",
+      "$type": "color"
+    },
+    "--figma-color-93000a": {
+      "$value": "#93000a",
+      "$type": "color"
+    },
+    "--figma-color-515f74": {
+      "$value": "#515f74",
+      "$type": "color"
+    }
+  },
+  "typography": {
+    "--figma-font-inter": {
+      "$value": "Inter",
+      "$type": "typography"
+    }
+  }
+}

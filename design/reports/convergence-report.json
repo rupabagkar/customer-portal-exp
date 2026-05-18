@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-05-18T04:50:04.115Z",
+  "summary": {
+    "totalScreens": 2,
+    "passing": 2,
+    "failing": 0,
+    "converged": 0,
+    "blocked": false
+  },
+  "screens": [
+    {
+      "screenId": "figma-109-88",
+      "screenName": "Login / Registration",
+      "route": "/login-registration",
+      "fidelity": 1,
+      "threshold": 0.6,
+      "meetsThreshold": true,
+      "status": "pass",
+      "invariants": 0,
+      "passed": 0,
+      "failed": 0,
+      "iterations": 0,
+      "failures": []
+    },
+    {
+      "screenId": "figma-109-171",
+      "screenName": "Main Dashboard",
+      "route": "/main-dashboard",
+      "fidelity": 1,
+      "threshold": 0.6,
+      "meetsThreshold": true,
+      "status": "pass",
+      "invariants": 0,
+      "passed": 0,
+      "failed": 0,
+      "iterations": 0,
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "artifacts": [
+    "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\reports\\visual-validation.json",
+    "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\reports\\visual-validation.md"
+  ],
+  "reasoning": [
+    {
+      "timestamp": "2026-05-18T04:50:07.060Z",
+      "phase": "plan",
+      "decision": "Config loaded",
+      "rationale": "rootDir=c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-05-18T04:50:07.077Z",
+      "phase": "plan",
+      "decision": "Planned 0 screen(s) for visual validation",
+      "rationale": "Screens: ",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-05-18T04:50:07.079Z",
+      "phase": "execute",
+      "decision": "No screens to validate",
+      "rationale": "resources-manifest.json has no mapped screens",
+      "context": {},
+      "severity": "info"
+    }
+  ],
+  "errors": [],
+  "duration": 0,
+  "metrics": {
+    "duration": 0,
+    "gatesTotal": 2,
+    "gatesPassed": 1
+  }
+}

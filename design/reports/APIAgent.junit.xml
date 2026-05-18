@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="4" failures="0" skipped="0" time="0.71">
+  <testsuite name="APIAgent" tests="4" failures="0" skipped="0">
+    <testcase name="design-ir-exists" classname="APIAgent.design-ir-exists">
+    </testcase>
+    <testcase name="has-api-contracts" classname="APIAgent.has-api-contracts">
+      <system-out>WARNING: No apiContracts in design.ir.json — will generate a placeholder API client</system-out>
+    </testcase>
+    <testcase name="files-generated" classname="APIAgent.files-generated">
+    </testcase>
+    <testcase name="manifest-exists" classname="APIAgent.manifest-exists">
+    </testcase>
+  </testsuite>
+</testsuites>

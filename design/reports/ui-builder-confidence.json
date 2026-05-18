@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-18T04:49:56.978Z"
+  },
+  "overall": 0.8,
+  "phases": {
+    "interpretation": 1,
+    "architecture": 0.7,
+    "synthesis": 1,
+    "validation": 0.5,
+    "optimization": 0.9
+  },
+  "perComponent": {
+    "Login-Registration": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Main-Dashboard": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    }
+  },
+  "thresholds": {
+    "minimum": 0.6,
+    "target": 0.8
+  }
+}

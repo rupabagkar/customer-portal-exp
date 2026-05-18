@@ -1,0 +1,26 @@
+{
+  "llmProvider": "copilot-figma",
+  "scope": "greenfield",
+  "complexity": "medium",
+  "projectType": "web",
+  "framework": "react",
+  "frameworkVersion": "react-19",
+  "backendFramework": "none",
+  "database": "none",
+  "cloud": "none",
+  "projectName": "Customer-Portal-Experience",
+  "frontendName": "",
+  "backendName": "",
+  "repoUrl": "C:\\Projects\\customer-support-portal",
+  "jiraTicket": "",
+  "designInput": {
+    "sources": [
+      "url"
+    ],
+    "url": "https://www.figma.com/design/TkwUCMjZFVby0SmunLNhdd/UI_design-to-code-generator_Testing?node-id=109-2&p=f&t=tHHiJR5JovA9N4Ev-0"
+  },
+  "resourcesDir": "",
+  "viewMode": "responsive",
+  "targetFormFactor": "desktop",
+  "maxContentWidth": 1440
+}

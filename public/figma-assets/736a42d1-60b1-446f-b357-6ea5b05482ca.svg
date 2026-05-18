@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Overlay">
+<rect width="26" height="26" rx="4" fill="var(--fill-0, #943700)" fill-opacity="0.1"/>
+<path id="Icon" d="M4 22V20L6 18V22H4V22M8 22V16L10 14V14V22H8V22M12 22V14L14 16.025V22H12V22M16 22V16.025L18 14.025V22H16V22M20 22V12L22 10V22H20V22M4 16.825V14L11 7L15 11L22 4V6.825L15 13.825L11 9.825L4 16.825V16.825" fill="var(--fill-0, #943700)"/>
+</g>
+</svg>

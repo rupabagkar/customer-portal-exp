@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-18T04:50:07.082Z",
+  "summary": {
+    "totalScreens": 0,
+    "validated": 0,
+    "passing": 0,
+    "failing": 0,
+    "severe": 0,
+    "skipped": 0,
+    "averageFidelityScore": 0,
+    "fidelityThreshold": 0.7,
+    "overallStatus": "pass"
+  },
+  "screens": [],
+  "gates": [
+    {
+      "id": "manifest-exists",
+      "description": "resources-manifest.json exists",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "vv-has-results",
+      "description": "Visual validation produced results",
+      "status": "warn",
+      "message": "No screens were validated",
+      "data": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-18T04:49:56.975Z",
+    "totalComponents": 2,
+    "byType": {
+      "new": 2
+    }
+  },
+  "components": {
+    "Login-Registration": {
+      "type": "new",
+      "filePath": "src/components/LoginRegistration",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Main-Dashboard": {
+      "type": "new",
+      "filePath": "src/components/MainDashboard",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    }
+  },
+  "stateMap": {},
+  "routingMap": {
+    "/login-registration": {
+      "screen": "Login / Registration",
+      "page": "src/pages/LoginRegistrationPage",
+      "guards": [],
+      "lazy": false
+    },
+    "/main-dashboard": {
+      "screen": "Main Dashboard",
+      "page": "src/pages/MainDashboardPage",
+      "guards": [],
+      "lazy": false
+    }
+  }
+}

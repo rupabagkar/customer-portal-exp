@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "path": "src/generated/api/api-types.ts",
+      "type": "ts"
+    },
+    {
+      "path": "src/generated/api/client.ts",
+      "type": "ts"
+    },
+    {
+      "path": "src/generated/api/services.ts",
+      "type": "ts"
+    },
+    {
+      "path": "src/generated/api/mocks/data.ts",
+      "type": "ts"
+    },
+    {
+      "path": "src/generated/api/mocks/handlers.ts",
+      "type": "ts"
+    },
+    {
+      "path": "src/generated/api/mocks/browser.ts",
+      "type": "ts"
+    },
+    {
+      "path": "src/generated/api/openapi.json",
+      "type": "json"
+    }
+  ],
+  "endpoints": 0
+}

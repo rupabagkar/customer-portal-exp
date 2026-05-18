@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="34" failures="0" skipped="0" time="162.15">
+  <testsuite name="UIBuilder" tests="34" failures="0" skipped="0">
+    <testcase name="inputs-present" classname="UIBuilder.inputs-present">
+    </testcase>
+    <testcase name="assumption-threshold" classname="UIBuilder.assumption-threshold">
+    </testcase>
+    <testcase name="no-invented-patterns" classname="UIBuilder.no-invented-patterns">
+    </testcase>
+    <testcase name="no-orphan-components" classname="UIBuilder.no-orphan-components">
+      <system-out>WARNING: Login-Registration, Main-Dashboard</system-out>
+    </testcase>
+    <testcase name="convention-compliance" classname="UIBuilder.convention-compliance">
+    </testcase>
+    <testcase name="files-synthesized" classname="UIBuilder.files-synthesized">
+    </testcase>
+    <testcase name="no-security-violations" classname="UIBuilder.no-security-violations">
+    </testcase>
+    <testcase name="token-usage" classname="UIBuilder.token-usage">
+      <system-out>WARNING: 5 raw value(s) detected â€” prefer design tokens</system-out>
+    </testcase>
+    <testcase name="base-npm-install" classname="UIBuilder.base-npm-install">
+    </testcase>
+    <testcase name="router-dep-installed" classname="UIBuilder.router-dep-installed">
+    </testcase>
+    <testcase name="tailwind-installed" classname="UIBuilder.tailwind-installed">
+    </testcase>
+    <testcase name="node-modules-installed" classname="UIBuilder.node-modules-installed">
+    </testcase>
+    <testcase name="architecture-conformance" classname="UIBuilder.architecture-conformance">
+    </testcase>
+    <testcase name="type-coverage" classname="UIBuilder.type-coverage">
+    </testcase>
+    <testcase name="no-forbidden-patterns" classname="UIBuilder.no-forbidden-patterns">
+    </testcase>
+    <testcase name="a11y-attributes" classname="UIBuilder.a11y-attributes">
+    </testcase>
+    <testcase name="route-consistency" classname="UIBuilder.route-consistency">
+    </testcase>
+    <testcase name="import-consistency" classname="UIBuilder.import-consistency">
+    </testcase>
+    <testcase name="token-usage" classname="UIBuilder.token-usage">
+      <system-out>WARNING: 109 raw value(s) found</system-out>
+    </testcase>
+    <testcase name="validation-overall" classname="UIBuilder.validation-overall">
+    </testcase>
+    <testcase name="tsc-compile-check" classname="UIBuilder.tsc-compile-check">
+    </testcase>
+    <testcase name="no-api-changes" classname="UIBuilder.no-api-changes">
+    </testcase>
+    <testcase name="optimization-suggestions" classname="UIBuilder.optimization-suggestions">
+    </testcase>
+    <testcase name="no-ux-regressions" classname="UIBuilder.no-ux-regressions">
+    </testcase>
+    <testcase name="reports-generated" classname="UIBuilder.reports-generated">
+    </testcase>
+    <testcase name="confidence-threshold" classname="UIBuilder.confidence-threshold">
+    </testcase>
+    <testcase name="assumptions-documented" classname="UIBuilder.assumptions-documented">
+      <system-out>WARNING: 0 assumptions documented</system-out>
+    </testcase>
+    <testcase name="pipeline-complete" classname="UIBuilder.pipeline-complete">
+    </testcase>
+    <testcase name="output-design/ui-build-plan.json" classname="UIBuilder.output-design/ui-build-plan.json">
+    </testcase>
+    <testcase name="output-design/ui-build-plan.json-valid-json" classname="UIBuilder.output-design/ui-build-plan.json-valid-json">
+    </testcase>
+    <testcase name="output-design/ui-architecture.json" classname="UIBuilder.output-design/ui-architecture.json">
+    </testcase>
+    <testcase name="output-design/ui-architecture.json-valid-json" classname="UIBuilder.output-design/ui-architecture.json-valid-json">
+    </testcase>
+    <testcase name="output-design/ui-builder-manifest.json" classname="UIBuilder.output-design/ui-builder-manifest.json">
+    </testcase>
+    <testcase name="output-design/ui-builder-manifest.json-valid-json" classname="UIBuilder.output-design/ui-builder-manifest.json-valid-json">
+    </testcase>
+  </testsuite>
+</testsuites>
