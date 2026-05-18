@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-18T04:49:58.773Z",
+    "agentVersion": "1.0.0",
+    "scope": "greenfield",
+    "filesScanned": 38
+  },
+  "summary": {
+    "totalFindings": 1,
+    "critical": 0,
+    "serious": 0,
+    "moderate": 1,
+    "riskLevel": "medium"
+  },
+  "findings": [
+    {
+      "id": "sec-uncontrolled-input",
+      "severity": "moderate",
+      "message": "Input fields without controlled state — may allow unexpected values",
+      "file": "src/components/LoginRegistration.tsx",
+      "occurrences": 1,
+      "lines": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/APIAgent",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "has-api-contracts",
+              "shortDescription": {
+                "text": "At least one API contract defined"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "has-api-contracts",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "No apiContracts in design.ir.json — will generate a placeholder API client"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "startTimeUtc": "2026-05-18T04:49:57.744Z",
+          "endTimeUtc": "2026-05-18T04:49:57.801Z"
+        }
+      ]
+    }
+  ]
+}

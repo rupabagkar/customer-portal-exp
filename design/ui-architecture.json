@@ -1,0 +1,52 @@
+{
+  "components": [
+    {
+      "name": "Login-Registration",
+      "type": "new",
+      "filePath": "src/components/LoginRegistration",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Main-Dashboard",
+      "type": "new",
+      "filePath": "src/components/MainDashboard",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    }
+  ],
+  "stateMap": {},
+  "routingMap": {
+    "/login-registration": {
+      "screen": "Login / Registration",
+      "page": "src/pages/LoginRegistrationPage",
+      "guards": [],
+      "lazy": false
+    },
+    "/main-dashboard": {
+      "screen": "Main Dashboard",
+      "page": "src/pages/MainDashboardPage",
+      "guards": [],
+      "lazy": false
+    }
+  },
+  "fileConventions": {
+    "components": "src/components",
+    "pages": "src/pages",
+    "hooks": "src/hooks",
+    "utils": "src/utils",
+    "styles": "src/styles"
+  },
+  "meta": {
+    "framework": "react",
+    "scope": "greenfield",
+    "decidedAt": "2026-05-18T04:47:17.068Z",
+    "totalComponents": 2,
+    "newComponents": 2,
+    "reusedComponents": 0
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="7" failures="0" skipped="0" time="0.97">
+  <testsuite name="SecurityAuditor" tests="7" failures="0" skipped="0">
+    <testcase name="inputs-present" classname="SecurityAuditor.inputs-present">
+    </testcase>
+    <testcase name="no-critical-findings" classname="SecurityAuditor.no-critical-findings">
+    </testcase>
+    <testcase name="no-serious-findings" classname="SecurityAuditor.no-serious-findings">
+    </testcase>
+    <testcase name="files-scanned" classname="SecurityAuditor.files-scanned">
+    </testcase>
+    <testcase name="security-audit-complete" classname="SecurityAuditor.security-audit-complete">
+    </testcase>
+    <testcase name="output-design/reports/security-audit.json" classname="SecurityAuditor.output-design/reports/security-audit.json">
+    </testcase>
+    <testcase name="output-design/reports/security-audit.json-valid-json" classname="SecurityAuditor.output-design/reports/security-audit.json-valid-json">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,189 @@
+{
+  "generatedAt": "2026-05-18T04:50:22.284Z",
+  "policyVersion": "1.2.0",
+  "decisions": [
+    {
+      "gateId": "V1",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V2-UI",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V2-API",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V3",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V5-Repair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V5-Visual",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": false,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V7",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {
+        "maxMissingRoutes": null
+      },
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V8",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {
+        "maxCompileErrors": null
+      },
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V6",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    }
+  ],
+  "escalationHistory": [
+    {
+      "gateId": "V1",
+      "passed": true,
+      "timestamp": "2026-05-18T04:47:14.988Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V2-UI",
+      "passed": true,
+      "timestamp": "2026-05-18T04:49:57.255Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 0
+    },
+    {
+      "gateId": "V2-API",
+      "passed": true,
+      "timestamp": "2026-05-18T04:49:57.981Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 0
+    },
+    {
+      "gateId": "V3",
+      "passed": true,
+      "timestamp": "2026-05-18T04:49:58.961Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 0
+    },
+    {
+      "gateId": "V5-Repair",
+      "passed": true,
+      "timestamp": "2026-05-18T04:50:07.404Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 0
+    },
+    {
+      "gateId": "V5-Visual",
+      "passed": false,
+      "timestamp": "2026-05-18T04:50:07.410Z",
+      "escalated": false,
+      "failureCount": 1,
+      "warningCount": 0
+    },
+    {
+      "gateId": "V7",
+      "passed": true,
+      "timestamp": "2026-05-18T04:50:07.420Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 0
+    },
+    {
+      "gateId": "V8",
+      "passed": true,
+      "timestamp": "2026-05-18T04:50:13.170Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 0
+    },
+    {
+      "gateId": "V6",
+      "passed": true,
+      "timestamp": "2026-05-18T04:50:22.280Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    }
+  ],
+  "summary": {
+    "totalGates": 9,
+    "passed": 8,
+    "blocked": 0,
+    "escalated": 0
+  }
+}

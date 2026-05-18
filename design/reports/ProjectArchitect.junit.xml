@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="4" failures="0" skipped="0" time="1.29">
+  <testsuite name="ProjectArchitect" tests="4" failures="0" skipped="0">
+    <testcase name="inputs-present" classname="ProjectArchitect.inputs-present">
+    </testcase>
+    <testcase name="strategy-produced" classname="ProjectArchitect.strategy-produced">
+    </testcase>
+    <testcase name="output-design/project-strategy.json" classname="ProjectArchitect.output-design/project-strategy.json">
+    </testcase>
+    <testcase name="output-design/project-strategy.json-valid-json" classname="ProjectArchitect.output-design/project-strategy.json-valid-json">
+    </testcase>
+  </testsuite>
+</testsuites>

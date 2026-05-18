@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-18T04:49:56.976Z"
+  },
+  "summary": {
+    "totalFiles": 32,
+    "violationsFound": 0,
+    "violationsSanitized": 0,
+    "riskLevel": "low"
+  },
+  "violations": [],
+  "securityRelevantComponents": [
+    {
+      "file": "src/components/types.ts",
+      "component": "src/components/types.ts",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/styles/tokens.css",
+      "component": "src/styles/tokens.css",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/components/LoginRegistration.tsx",
+      "component": "Login-Registration",
+      "flags": [
+        "form-handling",
+        "auth-related",
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/LoginRegistrationPage.tsx",
+      "component": "Login / Registration",
+      "flags": [
+        "auth-related",
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/MainDashboardPage.tsx",
+      "component": "Main Dashboard",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/routes.tsx",
+      "component": "src/pages/routes.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/App.tsx",
+      "component": "src/App.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/schemas/LoginRegistrationSchema.ts",
+      "component": "src/schemas/LoginRegistrationSchema.ts",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/services/LoginRegistrationService.ts",
+      "component": "src/services/LoginRegistrationService.ts",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/services/authService.ts",
+      "component": "src/services/authService.ts",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/components/guards/RequireAuth.tsx",
+      "component": "src/components/guards/RequireAuth.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/generated/componentRegistry.ts",
+      "component": "src/generated/componentRegistry.ts",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/store/appStore.ts",
+      "component": "src/store/appStore.ts",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/components/LoginRegistration.test.tsx",
+      "component": "src/components/LoginRegistration.test.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/pages/LoginRegistrationPage.test.tsx",
+      "component": "src/pages/LoginRegistrationPage.test.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/i18n/locales/en.json",
+      "component": "src/i18n/locales/en.json",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/services/apiClient.ts",
+      "component": "src/services/apiClient.ts",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": ".env.example",
+      "component": ".env.example",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/config/env.ts",
+      "component": "src/config/env.ts",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/components/LoginRegistration.stories.tsx",
+      "component": "src/components/LoginRegistration.stories.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    }
+  ]
+}

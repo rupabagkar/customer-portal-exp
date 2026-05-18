@@ -1,0 +1,92 @@
+{
+  "--figma-color-004ac6": {
+    "$type": "other",
+    "$value": "#004ac6",
+    "$description": "--figma-color-004ac6"
+  },
+  "--figma-color-d5e3fc": {
+    "$type": "other",
+    "$value": "#d5e3fc",
+    "$description": "--figma-color-d5e3fc"
+  },
+  "--figma-color-191b23": {
+    "$type": "other",
+    "$value": "#191b23",
+    "$description": "--figma-color-191b23"
+  },
+  "--figma-color-ffdbcd": {
+    "$type": "other",
+    "$value": "#ffdbcd",
+    "$description": "--figma-color-ffdbcd"
+  },
+  "--figma-color-dbe1ff": {
+    "$type": "other",
+    "$value": "#dbe1ff",
+    "$description": "--figma-color-dbe1ff"
+  },
+  "--figma-color-434655": {
+    "$type": "other",
+    "$value": "#434655",
+    "$description": "--figma-color-434655"
+  },
+  "--figma-color-c3c6d7": {
+    "$type": "other",
+    "$value": "#c3c6d7",
+    "$description": "--figma-color-c3c6d7"
+  },
+  "--figma-color-737686": {
+    "$type": "other",
+    "$value": "#737686",
+    "$description": "--figma-color-737686"
+  },
+  "--figma-font-inter": {
+    "$type": "other",
+    "$value": "Inter",
+    "$description": "--figma-font-inter"
+  },
+  "--figma-color-6b7280": {
+    "$type": "other",
+    "$value": "#6b7280",
+    "$description": "--figma-color-6b7280"
+  },
+  "--figma-color-2563eb": {
+    "$type": "other",
+    "$value": "#2563eb",
+    "$description": "--figma-color-2563eb"
+  },
+  "--figma-color-eeefff": {
+    "$type": "other",
+    "$value": "#eeefff",
+    "$description": "--figma-color-eeefff"
+  },
+  "--figma-color-16a34a": {
+    "$type": "other",
+    "$value": "#16a34a",
+    "$description": "--figma-color-16a34a"
+  },
+  "--figma-color-ba1a1a": {
+    "$type": "other",
+    "$value": "#ba1a1a",
+    "$description": "--figma-color-ba1a1a"
+  },
+  "--figma-color-943700": {
+    "$type": "other",
+    "$value": "#943700",
+    "$description": "--figma-color-943700"
+  },
+  "--figma-color-ffdad6": {
+    "$type": "other",
+    "$value": "#ffdad6",
+    "$description": "--figma-color-ffdad6"
+  },
+  "--figma-color-93000a": {
+    "$type": "other",
+    "$value": "#93000a",
+    "$description": "--figma-color-93000a"
+  },
+  "--figma-color-515f74": {
+    "$type": "other",
+    "$value": "#515f74",
+    "$description": "--figma-color-515f74"
+  }
+}

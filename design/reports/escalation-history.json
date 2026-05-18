@@ -1,0 +1,74 @@
+[
+  {
+    "gateId": "V1",
+    "passed": true,
+    "timestamp": "2026-05-18T04:47:14.988Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V2-UI",
+    "passed": true,
+    "timestamp": "2026-05-18T04:49:57.255Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V2-API",
+    "passed": true,
+    "timestamp": "2026-05-18T04:49:57.981Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V3",
+    "passed": true,
+    "timestamp": "2026-05-18T04:49:58.961Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V5-Repair",
+    "passed": true,
+    "timestamp": "2026-05-18T04:50:07.404Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V5-Visual",
+    "passed": false,
+    "timestamp": "2026-05-18T04:50:07.410Z",
+    "escalated": false,
+    "failureCount": 1,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V7",
+    "passed": true,
+    "timestamp": "2026-05-18T04:50:07.420Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V8",
+    "passed": true,
+    "timestamp": "2026-05-18T04:50:13.170Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V6",
+    "passed": true,
+    "timestamp": "2026-05-18T04:50:22.280Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "runId": "9312fbfa-6c71-4839-b962-6725f349fad2",
+  "timestamp": "2026-05-18T04:47:12.052Z",
+  "runFingerprint": "fea3659a30d79f07aca2b4c71bc781e6",
+  "deterministic": null,
+  "previousFingerprint": null,
+  "inputHashes": {
+    "agent-config.json": "0272c62feb1c8d56",
+    "design/project-memory.json": null,
+    "design/design.ir.json": null,
+    "design/manual-overrides.json": null,
+    "design/validation-policy.json": null,
+    "design/run-context.json": null,
+    "design/data-classification.json": null
+  },
+  "outputHashes": {},
+  "inputFiles": [
+    "agent-config.json",
+    "design/project-memory.json",
+    "design/design.ir.json",
+    "design/manual-overrides.json",
+    "design/validation-policy.json",
+    "design/run-context.json",
+    "design/data-classification.json"
+  ]
+}

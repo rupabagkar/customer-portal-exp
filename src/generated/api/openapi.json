@@ -1,0 +1,9 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Customer-Portal-Experience API",
+    "version": "1.0.0",
+    "description": "Auto-generated from design.ir.json by APIAgent"
+  },
+  "paths": {}
+}

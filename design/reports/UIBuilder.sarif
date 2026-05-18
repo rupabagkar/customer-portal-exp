@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/UIBuilder",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "no-orphan-components",
+              "shortDescription": {
+                "text": "2 orphan component(s) not referenced by any screen"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "token-usage",
+              "shortDescription": {
+                "text": "Generated code uses design tokens, not raw values"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "assumptions-documented",
+              "shortDescription": {
+                "text": "All assumptions explicitly documented"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "no-orphan-components",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "Login-Registration, Main-Dashboard"
+          }
+        },
+        {
+          "ruleId": "token-usage",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "5 raw value(s) detected â€” prefer design tokens"
+          }
+        },
+        {
+          "ruleId": "token-usage",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "109 raw value(s) found"
+          }
+        },
+        {
+          "ruleId": "assumptions-documented",
+          "ruleIndex": 2,
+          "level": "warning",
+          "message": {
+            "text": "0 assumptions documented"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "startTimeUtc": "2026-05-18T04:47:17.047Z",
+          "endTimeUtc": "2026-05-18T04:49:56.978Z"
+        }
+      ]
+    }
+  ]
+}

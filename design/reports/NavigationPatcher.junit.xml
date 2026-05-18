@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="4" failures="0" skipped="0" time="0.73">
+  <testsuite name="NavigationPatcher" tests="4" failures="0" skipped="0">
+    <testcase name="src-exists" classname="NavigationPatcher.src-exists">
+    </testcase>
+    <testcase name="no-href-hash" classname="NavigationPatcher.no-href-hash">
+    </testcase>
+    <testcase name="layout-has-shell" classname="NavigationPatcher.layout-has-shell">
+    </testcase>
+    <testcase name="router-link-used" classname="NavigationPatcher.router-link-used">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "status": "completed",
+    "analyzedAt": "2026-05-18T04:50:22.372Z",
+    "irComponents": 4,
+    "sourceFiles": 30,
+    "totalDrifts": 7,
+    "unimplemented": 1,
+    "undocumented": 6
+  },
+  "drifts": [
+    {
+      "type": "unimplemented",
+      "severity": "warning",
+      "component": "Login / Registration",
+      "irPath": "Login / Registration",
+      "message": "Component \"Login / Registration\" exists in Design IR but has no matching source file"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "ErrorBoundary",
+      "filePath": "src\\components\\error\\ErrorBoundary.tsx",
+      "message": "Component \"ErrorBoundary\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "RequireAuth",
+      "filePath": "src\\components\\guards\\RequireAuth.tsx",
+      "message": "Component \"RequireAuth\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "HeaderBar",
+      "filePath": "src\\components\\HeaderBar.tsx",
+      "message": "Component \"HeaderBar\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "isRegistered",
+      "filePath": "src\\generated\\componentRegistry.ts",
+      "message": "Component \"isRegistered\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "getImportPath",
+      "filePath": "src\\generated\\componentRegistry.ts",
+      "message": "Component \"getImportPath\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "ApiError",
+      "filePath": "src\\services\\apiClient.ts",
+      "message": "Component \"ApiError\" exists in code but not in Design IR"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "agent": "DesignMediator",
+  "status": "skipped",
+  "skipped": true,
+  "reason": "Mediation skipped for this run (greenfield or --skip-mediation)",
+  "timestamp": "2026-05-18T04:50:07.227Z"
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "structural-fidelity-report/1.0",
+  "generatedAt": "2026-05-18T04:50:03.017Z",
+  "summary": {
+    "framework": "react",
+    "outputDir": "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience",
+    "screenshotsDir": "c:\\Users\\a823496\\Documents\\CustomerExperience\\scope\\Customer-Portal-Experience\\design\\screenshots",
+    "screenshotsFound": 0,
+    "totalScreens": 2,
+    "screensWithPage": 2,
+    "averageScore": 93,
+    "good": 2,
+    "warn": 0,
+    "fail": 0,
+    "overallStatus": "PASS"
+  },
+  "screens": [
+    {
+      "screen": "Login / Registration",
+      "route": "/login-registration",
+      "pageName": "LoginregistrationPage",
+      "screenshotFile": null,
+      "status": "GOOD",
+      "contentScore": 95,
+      "structuralScore": 86,
+      "totalScore": 91,
+      "contentFound": [
+        "TaskFlow Pro",
+        "Master your workflow",
+        "with precision.",
+        "The enterprise-grade task management system",
+        "designed for high-performance teams.",
+        "JD",
+        "AM",
+        "RK",
+        "Joined by 10k+ professionals",
+        "Welcome Back",
+        "Please enter your details",
+        "Email address",
+        "name@company.com",
+        "Password",
+        "Forgot password?",
+        "Sign In",
+        "OR",
+        "Google",
+        "Github"
+      ],
+      "contentMissing": [
+        "••••••••"
+      ],
+      "structuralChecks": {
+        "notStub": true,
+        "hasCanvasScaler": true,
+        "hasImages": true,
+        "hasColourClasses": true,
+        "hasStyleSystem": true,
+        "hasInteractiveHandlers": true,
+        "screenshotLinked": false
+      },
+      "unhandledInteractive": 0,
+      "lines": 294,
+      "imgCount": 5
+    },
+    {
+      "screen": "Main Dashboard",
+      "route": "/main-dashboard",
+      "pageName": "MaindashboardPage",
+      "screenshotFile": null,
+      "status": "GOOD",
+      "contentScore": 100,
+      "structuralScore": 86,
+      "totalScore": 94,
+      "contentFound": [
+        "Search tasks, projects...",
+        "JD",
+        "+12%",
+        "Total Tasks",
+        "1,248",
+        "+5%",
+        "Completed",
+        "952",
+        "-2%",
+        "Overdue",
+        "18",
+        "84%",
+        "Team Performance",
+        "High",
+        "Task Analytics",
+        "Target",
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "contentMissing": [],
+      "structuralChecks": {
+        "notStub": true,
+        "hasCanvasScaler": true,
+        "hasImages": true,
+        "hasColourClasses": true,
+        "hasStyleSystem": true,
+        "hasInteractiveHandlers": true,
+        "screenshotLinked": false
+      },
+      "unhandledInteractive": 0,
+      "lines": 548,
+      "imgCount": 17
+    }
+  ]
+}
